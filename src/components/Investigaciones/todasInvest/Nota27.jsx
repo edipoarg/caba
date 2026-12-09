@@ -112,25 +112,31 @@ const Nota27 = () => {
         a la protesta, orientada a consolidar el gobierno político de las
         fuerzas. Establecía pautas de negociación previas al desalojo y
         estipulaba una regulación del armamento y del uso de la fuerza:
-      </h4>
-      <ul>
-        <li className={styles.singularText}>
+      </h4>{" "}
+      <ul
+        className={styles.singularText}
+        style={{
+          listStyleType: "disc",
+          paddingLeft: "calc(10vw + 1.5em)",
+        }}
+      >
+        <li style={{ display: "list-item", marginBottom: "0.5em" }}>
           Prohibía la portación de armas de fuego y de munición de poder letal
           por parte del personal que estuviera en la protesta.
         </li>
-        <li className={styles.singularText}>
+        <li style={{ display: "list-item", marginBottom: "0.5em" }}>
           Prohibía las pistolas lanza gases.
         </li>
-        <li className={styles.singularText}>
+        <li style={{ display: "list-item", marginBottom: "0.5em" }}>
           Restringía las postas de goma a fines defensivos y no como método de
           dispersión.
         </li>
-        <li className={styles.singularText}>
+        <li style={{ display: "list-item", marginBottom: "0.5em" }}>
           Los químicos y antitumultos debían quedar como último recurso y bajo
           orden explícita del jefe del operativo, quien quedaba como responsable
           en caso de abusos.
         </li>
-        <li className={styles.singularText}>
+        <li style={{ display: "list-item", marginBottom: "0.5em" }}>
           Establecía la obligación para todo el personal interviniente de que
           estuvieran claramente identificados, y garantías para la prensa.
         </li>
