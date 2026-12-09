@@ -123,7 +123,7 @@
   },
   {
     "nombre": "Martin Oroná",
-    "imagen": "",
+    "imagen": "https://static.wixstatic.com/media/0f4ca0_95191e01302b472094e019bc48c9c334~mv2.jpg/v1/crop/x_0,y_0,w_900,h_1358/fill/w_841,h_1270,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mart%C3%ADn%20Oron%C3%A1.jpg",
     "info": "(1977). Ilustrador. Cursó Diseño Gráfi co en la UBA y estudió ilustración con Ariel Olivetti y Juan Bobillo. Ilustra y diseña juegos de mesa, juguetes y elementos promocionales para licencias. Publicó en Brando, Rolling Stone, Genios, Jardín y Mi Salita. behance.net/martinorona",
     "enlaceVer": "/martin-orona"
   },
@@ -186,5 +186,17 @@
     "imagen": "https://static.wixstatic.com/media/0f4ca0_2112e736f23c48b0bd601314f4a6b7f1~mv2.jpg/v1/crop/x_0,y_0,w_3024,h_3906/fill/w_1682,h_2092,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Pitucardi.jpg",
     "info": "(1983). Es dibujante, autor y profesor de arte. Es creador de la saga de historietas “Lucy, el gato malvado” (Musaraña) y participó en las publicaciones “Dormir y despertar” (Editorial Paradojas), “Marea” (antología Festival Sudestada), Microcentro cuenta historietas (Planeta Cómic) y Las grandes ligas, entre otras. También hace música. Vive en Buenos Aires, donde dicta talleres de dibujo. @pitucardi",
     "enlaceVer": "/pitucardi"
+  },
+  {
+    "nombre": "Florencia Masotta",
+    "imagen": "https://static.wixstatic.com/media/0f4ca0_2842d2adad594f14a8999a8a009d5d6c~mv2.jpeg/v1/crop/x_157,y_0,w_1286,h_1600/fill/w_841,h_1046,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Florencia(1).jpeg",
+    "info": "(1996). Politóloga pero se autopercibe socióloga. Es becaria doctoral del CONICET y docente universitaria en la UBA. Integra el Programa de Estudios del Control Social (PECoS) del Instituto Gino Germani, donde aprendió a andar siempre attenti al lupo.",
+    "enlaceVer": "/florencia-masotta"
+  },
+  {
+    "nombre": "Romina Méndez",
+    "imagen": "https://static.wixstatic.com/media/0f4ca0_b4e5ad6fb8064f198d3b10a6866fc7a3~mv2.jpeg/v1/crop/x_45,y_0,w_669,h_832/fill/w_669,h_832,al_c,q_85,enc_avif,quality_auto/Romina(1).jpeg",
+    "info": "(1991) Editora de la UBA y estudiante de Periodismo en la UNDAV. Coordina las redes sociales en Crónica. La literatura y el rock como estandarte.",
+    "enlaceVer": "/romina-mendez"
   }
 ]

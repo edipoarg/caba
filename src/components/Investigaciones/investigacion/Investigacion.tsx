@@ -28,7 +28,7 @@ import Nota23 from "../todasInvest/Nota23";
 import Nota24 from "../todasInvest/Nota24";
 import Nota25 from "../todasInvest/Nota25";
 import Nota26 from "../todasInvest/Nota26";
-
+import Nota27 from "../todasInvest/Nota27";
 
 interface InvestigacionModel {
   id: string;
@@ -73,6 +73,7 @@ const componentesNotas: ComponentesNotas = {
   "el-algoritmo-te-identifico": Nota24,
   "la-sociedad-de-los-policías-muertos": Nota25,
   "malvinas-como-pantalla": Nota26,
+  "te-encanara-un-robocop-sin-ley": Nota27,
 };
 
 const Investigacion = () => {
