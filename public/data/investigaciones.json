@@ -322,5 +322,17 @@
     "dominio": "te-encanara-un-robocop-sin-ley",
     "tipoInvestigacion": "informe",
     "region": "Caba"
+  },
+   {
+    "id": "i28",
+    "titulo": "Milton y Eneas: cómo se fabrica el enemigo interno",
+    "autorxs": "Fernando Brovelli",
+    "ilus": "Pitucardi",
+    "fecha": "14/12/2026",
+    "imagen": "https://static.wixstatic.com/media/0f4ca0_2b88c00f3e074b99a28136110477f684~mv2.jpg/v1/fill/w_990,h_626,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MILTON%20Y%20ENEAS%20x%20Pitucardi%20-%20MAPA%20POLI.jpg",
+    "textoBajada": "Tras la manifestación del 11 de febrero contra la reforma laboral, hubo dos personas que la policía capturó varios días después. Hoy las acusan de terroristas y enfrentan una posible condena de 30 años. “Cuando alguno de los delitos previstos en este Código [...] hubiere sido cometido con la finalidad de aterrorizar a la población u obligar a las autoridades públicas nacionales o gobiernos extranjeros o agentes de una organización internacional a realizar un acto o abstenerse de hacerlo, la escala se incrementará en el doble del mínimo y el máximo.”. “Las agravantes previstas en este artículo no se aplicarán cuando el o los hechos de que se traten tuvieren lugar en ocasión del ejercicio de derechos humanos y/o sociales o de cualquier otro derecho constitucional”. Artículo 41 quinquies, del Código Penal. Sancionado en 2011",
+    "dominio": "milton-y-eneas",
+    "tipoInvestigacion": "informe",
+    "region": "Caba"
   }
 ]
