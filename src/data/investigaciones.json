@@ -310,5 +310,17 @@
     "dominio": "malvinas-como-pantalla",
     "tipoInvestigacion": "informe",
     "region": "Caba"
+  },
+   {
+    "id": "i27",
+    "titulo": "Te encanará un robocop sin ley: la protesta menos protocolar",
+    "autorxs": "Florencia Masotta y Romina Méndez",
+    "ilus": "Martín Oroná",
+    "fecha": "9/12/2026",
+    "imagen": "https://static.wixstatic.com/media/0f4ca0_878aa766a2a94251b30a4a7ecdf0d51d~mv2.jpg/v1/fill/w_990,h_626,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/PROTESTAS%20x%20Mart%C3%ADn%20Oron%C3%A1%20-%20MAPA%20POLI.jpg",
+    "textoBajada": "La calle es un espacio que parece sitiado por un Gobierno que prometió reprimir las manifestaciones y lo cumple. Sin embargo, se corre a pasos agigantados el límite de la violencia ejercida por el Estado. Los protocolos, los consejos internacionales y nuestra realidad.",
+    "dominio": "te-encanara-un-robocop-sin-ley",
+    "tipoInvestigacion": "informe",
+    "region": "Caba"
   }
 ]

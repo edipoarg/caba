@@ -5,13 +5,13 @@ import MapaBlur from "../MapaBlur/MapaBlur";
 import TodasInvestigaciones from "./todasInvest/TodasInvestigaciones";
 
 const tituloNotaPrincipal =
-  "Te encanará un robocop sin ley: la protesta menos protocolar";
+  "Milton y Eneas: cómo se fabrica el enemigo interno";
 const fechaUltimoReporte = "Febrero 2026";
 const fotoNotaPrincipal =
-  "https://static.wixstatic.com/media/0f4ca0_878aa766a2a94251b30a4a7ecdf0d51d~mv2.jpg/v1/fill/w_990,h_626,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/PROTESTAS%20x%20Mart%C3%ADn%20Oron%C3%A1%20-%20MAPA%20POLI.jpg";
-const fechaNotaPrincipal = "09/12/2026";
-const autorxsNotaPrincipal = "Florencia Masotta y Romina Méndez";
-const ilusNotaPrincipal = "Martín Oroná";
+  "https://static.wixstatic.com/media/0f4ca0_2b88c00f3e074b99a28136110477f684~mv2.jpg/v1/fill/w_990,h_626,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MILTON%20Y%20ENEAS%20x%20Pitucardi%20-%20MAPA%20POLI.jpg";
+const fechaNotaPrincipal = "14/12/2026";
+const autorxsNotaPrincipal = "Fernando Brovelli";
+const ilusNotaPrincipal = "Pitucardi";
 const numeroReporte = "6to";
 
 const Investigaciones = () => {
@@ -35,7 +35,7 @@ const Investigaciones = () => {
         <section className={styles.investigaciones}>
           <section className={styles.investNovedades}>
             <Link
-              to="/investigacion/te-encanara-un-robocop-sin-ley"
+              to="/investigacion/milton-y-eneas"
               className={styles.novedadContainer}
             >
               <article className={styles.notaPrincipal}>
